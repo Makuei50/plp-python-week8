@@ -1,0 +1,28 @@
+PERSONAL MINI-TOOLKIT PLAN
+
+TOOLS
+
+1. Python Quiz Game
+   This tool asks three beginner Python questions, checks the answers, and displays the final score.
+   Concepts: list, for loop, input(), conditionals, score variable, and f-strings.
+
+2. To-Do List
+   This tool lets the user add tasks, view the current tasks, and remove a task while the program is running.
+   Concepts: changing list, while loop, for loop, conditionals, input(), and f-strings.
+
+3. Simple Calculator
+   This tool accepts two numbers and performs addition, subtraction, multiplication, or division.
+   Concepts: input(), variables, conditionals, try/except, and f-strings.
+
+EXACT MAIN MENU TEXT
+
+Welcome to your Personal Mini-Toolkit!
+
+===== MAIN MENU =====
+1. Python Quiz Game
+2. To-Do List
+3. Simple Calculator
+4. Quit
+Choose a tool (1-4):
+
+The menu appears again after a tool finishes. Choosing 4 exits the program with a friendly goodbye message. An invalid choice displays a polite message and returns to the menu.
